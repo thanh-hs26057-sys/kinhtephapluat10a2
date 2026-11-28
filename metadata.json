@@ -1,0 +1,6 @@
+{
+  "name": "SMART LEARNING - Giáo dục Kinh tế và Pháp luật 10",
+  "description": "Hệ thống học tập thông minh môn Giáo dục Kinh tế và Pháp luật 10 - Trường THCS, THPT Ngôi Sao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
